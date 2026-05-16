@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Corrupted Mind - The Black Cat</title>
+    <meta name="description" content="An immersive gothic horror experience inspired by The Black Cat. Explore the corrupted mind.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Environmental layers -->
+    <div id="room-environment">
+        <div class="room-wall"></div>
+        <div class="room-floor"></div>
+    </div>
+    
+    <div id="ambient-overlay"></div>
+    <div id="fog-container"></div>
+    <div id="dust-particles"></div>
+    
+    <!-- Realistic blood canvas -->
+    <canvas id="blood-canvas"></canvas>
+    
+    <!-- Overlays -->
+    <div id="glitch-overlay"></div>
+    <div id="vignette"></div>
+    
+    <!-- Watcher Cat Eye (Pluto) -->
+    <div id="watcher-eye">
+        <div class="pupil"></div>
+    </div>
+    
+    <!-- Audio -->
+    <audio id="clock-tick" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7311f97334.mp3" loop></audio>
+    <audio id="creak-sound" src="https://cdn.pixabay.com/download/audio/2021/08/09/audio_6a20689886.mp3"></audio>
+    <audio id="box-hit" src="https://cdn.pixabay.com/download/audio/2022/03/24/audio_24e03f9054.mp3"></audio>
+    <audio id="whispers" src="https://cdn.pixabay.com/download/audio/2022/10/24/audio_34b3dc0c59.mp3" loop></audio>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <div id="content-layout">
+            
+            <div id="item-display">
+                <!-- Content will be injected here by JS -->
+            </div>
+
+            <div id="box-wrapper">
+                <div id="box-shadow"></div>
+                <div id="box-glow"></div>
+                <div id="box-assembly">
+                    <img src="assets/cursed_box.png" alt="Base" class="box-part" id="box-base">
+                    <img src="assets/cursed_box.png" alt="Lid" class="box-part" id="box-lid">
+                    <div id="box-inside-glow"></div>
+                </div>
+                <div id="click-hint">Dare to open...</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="blackout-screen"></div>
+    <script src="script.js"></script>
+</body>
+</html>
