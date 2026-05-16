@@ -105,10 +105,24 @@ body {
 
 @media (max-width: 900px) {
     #content-layout {
-        flex-direction: column;
-        justify-content: center;
-        gap: 2rem;
+        flex-direction: column-reverse; /* Box at bottom, text at top on mobile */
+        justify-content: flex-end;
+        gap: 1.5rem;
     }
+    
+    /* Scale down elements for tablet/mobile */
+    #box-wrapper, #box-assembly { width: 280px; height: 280px; }
+    .element-title { font-size: 2rem; }
+    .element-text, .quote-text { font-size: 1.1rem; }
+    .element-image { max-height: 200px !important; }
+}
+
+@media (max-width: 480px) {
+    .main-container { padding: 1rem; }
+    #box-wrapper, #box-assembly { width: 240px; height: 240px; }
+    .element-title { font-size: 1.6rem; }
+    .element-text, .quote-text { font-size: 1rem; }
+    .css-key-tag { width: 120px; height: 60px; font-size: 1.8rem; }
 }
 
 /* Item Display */
