@@ -4,7 +4,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const clockTick = document.getElementById('clock-tick');
     const creakSound = document.getElementById('creak-sound');
     const boxHit = document.getElementById('box-hit');
-    const whispers = document.getElementById('whispers');
 
     let clickCount = 0;
     let isAnimating = false;
@@ -12,9 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Start Audio
     document.body.addEventListener('click', function startAudio() {
         clockTick.volume = 0.2;
-        whispers.volume = 0.1;
         clockTick.play().catch(() => {});
-        whispers.play().catch(() => {});
         document.body.removeEventListener('click', startAudio);
     }, { once: true });
 
@@ -165,7 +162,6 @@ document.addEventListener('DOMContentLoaded', () => {
             isAnimating = true;
             
             // Cinematic Blackout
-            whispers.volume = 1.0;
             creakSound.volume = 1.0;
             creakSound.currentTime = 0; creakSound.play();
             
@@ -229,7 +225,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             if(data.endGame) {
-                whispers.volume = 0.5;
                 clockTick.volume = 0.7;
             }
 
